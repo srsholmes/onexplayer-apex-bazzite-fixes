@@ -1,6 +1,10 @@
 {
   "name": "onexplayer-apex-tools",
   "version": "0.1.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/srsholmes/onexplayer-apex-bazzite-fixes.git"
+  },
   "description": "Decky Loader plugin for OneXPlayer Apex fixes and fan control",
   "type": "module",
   "scripts": {
